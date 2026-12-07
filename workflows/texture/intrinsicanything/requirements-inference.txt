@@ -11,7 +11,7 @@ carvekit-colab==4.1.0
 pillow==10.4.0
 opencv-python-headless==4.9.0.80
 imageio==2.9.0
-pytorch-lightning==1.5.2
+pytorch-lightning==2.6.1
 omegaconf==2.1.1
 einops==0.3.0
 transformers==4.22.2
