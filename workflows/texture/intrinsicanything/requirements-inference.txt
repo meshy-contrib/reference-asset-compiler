@@ -14,7 +14,7 @@ imageio==2.9.0
 pytorch-lightning==1.5.2
 omegaconf==2.1.1
 einops==0.3.0
-transformers==4.22.2
+transformers==5.25.0
 kornia==0.6.0
 torchmetrics==0.6.0
 diffusers==0.12.1
